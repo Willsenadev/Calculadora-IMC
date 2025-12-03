@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de IMC</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Ícones -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!--Dark Mode-->
+    <button id="toggle-dark" class="dark-btn">
+        <i class="fa-solid fa-moon"></i>
+    </button>
+    
+
+    <div class="container">
+       
+
+        <h2><i class="fa-solid fa-weight-scale"></i> Calculadora de IMC</h2>
+        
+
+        <label for="peso"><i class="fa-solid fa-dumbbell"></i> Peso (kg)</label>
+        <input type="number" id="peso" step="0.1">
+
+        <label for="altura"><i class="fa-solid fa-ruler"></i> Altura (m)</label>
+        <input type="number" id="altura" step="0.01">
+
+        <button id="btn-calcular">
+            <i class="fa-solid fa-calculator"></i> Calcular
+        </button>
+
+        <p id="resultadoIMC"></p>
+        <p id="classificacao"></p>
+
+        <!-- Gráfico -->
+        <div class="grafico-container">
+            <div class="barra-base">
+                <div id="barra-indicador"></div>
+            </div>
+            <div class="escala">
+                <span>Abaixo</span>
+                <span>Normal</span>
+                <span>S. Peso</span>
+                <span>Ob. I</span>
+                <span>Ob. II</span>
+                <span>Ob. III</span>
+            </div>
+        </div>
+                <!-- Botões extras -->
+                 <div class="extra-buttons">
+                    <button id="btn-pdf">
+                        <i class="fa-solid fa-file-pdf"></i> Exportar PDF
+                    </button>
+
+                    <button id="btn-historico">
+                        <i class="fa-solid fa-clock-rotate-left"></i>Histórico
+                    </button>
+                 </div>
+
+             <!-- Histórico -->
+              <div id="historico-container" class="hidden">
+                <h3><i class="fa-solid fa-list"></i>Historico de IMCs</h3>
+                <ul id="lista-historico"></ul>
+              </div>    
+
+
+    </div>
+
+     <!-- Sons -->
+    <audio id="som-calculo" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_a5e840da62.mp3" preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
